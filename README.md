@@ -1,6 +1,8 @@
 # Brewed to Perfection: A Sleepy Owl Barista's First Latte Art
 
-[![make.fun bounty](https://make.fun/badge.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![make.fun · u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![rank](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/Tienne0809/sleepy-owl-latte-entry-dec17/rank.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
+[![reward](https://make.fun/badge/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db/Tienne0809/sleepy-owl-latte-entry-dec17/reward.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 
 A cozy storybook picture, drawn entirely in code: a tiny sleepy owl
 barista in a teal apron pours steamed milk from a steel pitcher into a
@@ -20,7 +22,7 @@ That writes `entry.png` (1024x1024 PNG, well under 1 MiB) to
 `/output/entry.png` when that directory is available, and always
 beside the script as `./entry.png`. Python 3, standard library only -
 no installs, no network, no image libraries. The whole render takes
-about a second.
+about a second on a typical machine.
 
 ## How it is drawn
 

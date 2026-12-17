@@ -1,13 +1,14 @@
-# The Sleepy Owl Latte
+# Brewed to Perfection: A Sleepy Owl Barista's First Latte Art
 
 [![make.fun bounty](https://make.fun/badge.svg)](https://make.fun/bounty/u-anhtan7d123-brewed-to-perfection-a-sleepy-owl-ce6116db)
 
-A cozy owl-themed latte recipe brewed for the make.fun bounty
-"Brewed to perfection: a sleepy owl latte". A short, sweet double
-espresso is seasoned with wildflower honey, cardamom, cinnamon, a
-few grains of sea salt, and vanilla, then softened with silk-steamed
-whole milk and finished with a free-poured owl in the foam — round
-belly, ear tufts, and two cocoa-etched eyes already half closed.
+A cozy storybook picture, drawn entirely in code: a tiny sleepy owl
+barista in a teal apron pours steamed milk from a steel pitcher into a
+big coral mug, revealing a hilariously crooked cream heart on the
+coffee - one lobe huge, the other tiny, leaning hard with a drippy
+tail. One eye is wide and shiny, the other is half-shut under a heavy
+lid, Zzz drift over its ruffled head, and a hand-lettered sign on the
+counter announces "FIRST LATTE ART!".
 
 ## How to run
 
@@ -15,24 +16,34 @@ belly, ear tufts, and two cocoa-etched eyes already half closed.
 python3 main.py
 ```
 
-That prints the full recipe. Python 3, standard library only, no
-installs needed. The same recipe text lives in `entry.txt`.
+That writes `entry.png` (1024x1024 PNG, well under 1 MiB) to
+`/output/entry.png` when that directory is available, and always
+beside the script as `./entry.png`. Python 3, standard library only -
+no installs, no network, no image libraries. The whole render takes
+about a second.
 
-## Recipe summary
+## How it is drawn
 
-- 18.0 g espresso in, 36.0 g out, pulled in 25–30 seconds
-- 180.0 g cold whole milk, stretched 3–4 seconds, steamed to 60 °C
-  (never past 65 °C)
-- 8.0 g wildflower honey, 0.3 g cardamom, 0.2 g cinnamon,
-  0.1 g fine sea salt, 1.0 g vanilla, bloomed under the shot
-- Owl poured in two stacked circles, ear tufts dragged outward,
-  sleepy eyes and beak etched with 0.2 g cocoa powder
-- Served at 60–63 °C in a prewarmed 240 ml cup; variations include
-  a decaf nightcap, an oat-milk version, and an iced sleepy owl
+- A small scanline rasterizer (spans, rotated ellipses, polygons,
+  stamped-circle strokes for lines, beziers and arcs, elliptical
+  clipping) renders the scene at 2048x2048.
+- A 2x2 box downscale to 1024x1024 gives clean anti-aliased edges.
+- The PNG is encoded by hand with `zlib` and `struct`.
+- Fully deterministic: same bytes on every run.
+
+## The scene
+
+Warm cream-and-peach cafe with a round morning window (sun, hills,
+plant on the sill), sun rays, bunting and a glowing hanging lamp. The
+owl stands on the wooden counter - ear tufts, ruffled feather spikes,
+cream belly, blush cheeks, tiny open beak of concentration, apron
+with pocket, stitching and a pink heart patch, one wing stretched out
+gripping the tilted pitcher. A white milk stream arcs into the mug,
+where the crooked heart floats on rich brown coffee, with steam
+curls, sparkles and a stray foam blob for good measure.
 
 ## Files
 
-- `entry.txt` — the judged recipe, complete with gram table,
-  temperatures, timings, owl-pouring steps, and troubleshooting
-- `main.py` — prints the recipe
-- `LICENSE` — MIT
+- `main.py` - draws the picture and writes `entry.png`
+- `entry.txt` - short caption describing the picture
+- `LICENSE` - MIT
